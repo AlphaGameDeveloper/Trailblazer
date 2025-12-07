@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/platformio/platformio-core/develop/platformio/assets/schema/library.json",
+  "name": "Trailblazer",
+  "version": "1.0.0",
+  "description": "Crappy logger system for Arduino projects.",
+  "keywords": "logger,arduino,logging",
+  "authors": [
+    {
+        "name": "Damien Boisvert",
+        "email": "damien@alphagame.dev"
+    }
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlphaGameDeveloper/Trailblazer.git"
+  },
+  "frameworks": [
+    "arduino"
+  ]
+}
